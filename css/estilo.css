@@ -1,0 +1,11 @@
+.janela{position:fixed;inset:0;display:grid;place-items:center;background:#0009;font-family:'Trebuchet MS',sans-serif;color:#fff;overflow:auto}
+.janela[hidden]{display:none}
+.janela>*{width:min(340px,86vw);padding:22px;border-radius:18px;background:#09182c;text-align:center}
+h2{margin:0 0 12px;color:#ffd23f}
+input,button{box-sizing:border-box;width:100%;margin-top:10px;padding:12px;border:0;border-radius:24px;font:bold 16px inherit;text-align:center}
+button{background:#ffd23f;color:#0d2b4e;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+td,th{padding:4px;border-bottom:1px solid #fff2}
+tr.atual{background:#2196d655}
+ul{margin:0;padding-left:18px;text-align:left;line-height:1.4}
+li{margin-bottom:8px}

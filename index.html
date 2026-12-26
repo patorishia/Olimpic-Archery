@@ -1,0 +1,27 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Olimpic Archery</title>
+<style>html,body{margin:0;overflow:hidden;background:#0d2b4e}canvas{display:block;touch-action:none}</style>
+<link rel="stylesheet" href="css/estilo.css"><script src="p5/p5.min.js"></script><script src="p5/p5.sound.js"></script><script src="js/config.js"></script><script src="js/microfone.js"></script><script src="js/alvo.js"></script><script src="js/flecha.js"></script><script src="js/cenario.js"></script><script src="js/interface.js"></script><script src="js/ranking.js"></script><script src="js/efeitos.js"></script><script src="js/jogo.js"></script><script src="js/entrada.js"></script></head><body>
+<div id="janela-nome" class="janela" hidden><form>
+  <h2>Quem vai atirar?</h2>
+  <input name="jogador" maxlength="16" required placeholder="O teu nome" aria-label="Nome do jogador">
+  <button>Jogar</button>
+</form></div>
+<div id="janela-ajuda" class="janela" hidden><div>
+  <h2>Como jogar</h2>
+  <ul>
+    <li><b>Aponta</b> movendo o rato ou o dedo. A mira treme, e o alvo mexe-se aos 50 e 70 m.</li>
+    <li><b>Com voz:</b> liga o microfone, faz “aaah” e cala-te quando a barra estiver no verde. Não precisas de clicar. Uma voz firme dá mais precisão.</li>
+    <li><b>Sem voz:</b> segura o clique ou Espaço e larga no verde.</li>
+    <li><b>Zona verde:</b> a força certa. Antes dela a flecha cai, depois passa por cima.</li>
+    <li><b>Vento:</b> vê a seta no canto e aponta para o lado contrário.</li>
+    <li><b>Pontos:</b> 3 distâncias, 3 flechas em cada, até 10 pontos por flecha.</li>
+    <li><b>Teclas:</b> M microfone, S som.</li>
+  </ul>
+  <button id="fechar-ajuda" onclick="this.closest('.janela').hidden=true;this.blur()">Percebi</button>
+</div></div>
+<div id="janela-fim" class="janela" hidden><div>
+  <h2 id="medalha"></h2><p id="resultado"></p>
+  <table><thead><tr><th>#</th><th>Jogador</th><th>Pontos</th></tr></thead><tbody></tbody></table>
+  <button id="outra">Jogar outra vez</button>
+</div></div>
+</body></html>
